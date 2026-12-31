@@ -4,7 +4,7 @@ Jogo de oficina para Windows: desmontar, consertar, pintar e dirigir carros dos 
 
 ## Baixar
 
-**[Baixar a versão 14.9 (1,4 GB)](https://github.com/guilhermeabreumh-cloud/garagem86-jogo/releases/download/v14.9/garagem86-14.9.zip)**
+**[Baixar a versão 14.10 (1,4 GB)](https://github.com/guilhermeabreumh-cloud/garagem86-jogo/releases/download/v14.10/garagem86-14.10.zip)**
 
 As outras versões ficam em [Releases](https://github.com/guilhermeabreumh-cloud/garagem86-jogo/releases). Não use o botão "Code": ele baixa só este texto.
 
@@ -18,9 +18,9 @@ As outras versões ficam em [Releases](https://github.com/guilhermeabreumh-cloud
 
 Windows 64 bits, placa de vídeo com DirectX 12 e driver atualizado. Não precisa instalar mais nada. Em placa mais fraca que uma RTX 3050, comece com a qualidade **Baixa**, em Opções; não sabemos como roda nessas placas. A primeira abertura pode demorar.
 
-## Já tem a 14.7?
+## Já tem uma versão antiga?
 
-Extraia a 14.9 em outro lugar, sem misturar com a pasta antiga. Antes de abrir, guarde uma cópia da pasta do jogo salvo: `%USERPROFILE%\AppData\LocalLow\Garagem 86\Garagem 86`. Para jogar em dois, os dois precisam trocar para a 14.9.
+Extraia a 14.10 em outro lugar, sem misturar com a pasta antiga. Antes de abrir, guarde uma cópia da pasta do jogo salvo: `%USERPROFILE%\AppData\LocalLow\Garagem 86\Garagem 86`. Para jogar em dois, os dois precisam trocar para a 14.10.
 
 ## Jogar em dois
 
@@ -32,11 +32,15 @@ Extraia a 14.9 em outro lugar, sem misturar com a pasta antiga. Antes de abrir, 
 
 ## Defeitos conhecidos
 
-- Ao tirar uma peça do porta-malas, as mãos ficam numa posição estranha.
-- No Voyage, do banco do motorista, há uma barra solta no para-brisa e frisos cruzados no vidro da porta.
-- No Opala, os botões do painel encostam no velocímetro.
+- No hatch, com a porta aberta, o forro desce uns 3 cm além da borda de baixo e fica afastado da chapa.
+- No Chevette, um dos quatro parafusos do para-lama para a uns 4 mm da chapa.
+- No Voyage de um jogo salvo, uma emenda de pintura por dentro ou na borda da porta pode aparecer 2 a 4 cm fora do lugar.
+- Carro pintado na 14.3 ou na 14.4 pode abrir com a tinta fora do lugar.
+- Em dois, com conexão ruim na hora da batida, um dos carros pode não amassar.
+- Lataria já batida em garagem da 14.9 pode aparecer com o amassado cerca de 1 cm deslocado.
+- Se a conexão cair numa corrida apostada, quem caiu perde a aposta.
 - Travadinhas curtas ao abrir a garagem e ao trocar de carro.
-- Em dois, quem entra sente uma travada de até 1,3 segundo ao entrar e outra na chegada da corrida.
+- Entre dois computadores, pela rede, a 14.10 ainda não foi testada.
 
 ## Créditos
 
