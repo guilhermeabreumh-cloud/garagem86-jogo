@@ -1,6 +1,6 @@
 # Garagem 86
 
-Jogo de oficina para Windows: desmontar, consertar, pintar e dirigir carros dos anos 80. Esta é uma versão de teste, com defeitos conhecidos.
+Jogo de oficina para Windows: desmontar, consertar, pintar e dirigir carros dos anos 80. Esta é uma versão de teste, com defeitos conhecidos. O desenvolvimento está em pausa desde 31/12/2026; a 14.11 é a última versão.
 
 ## Baixar
 
