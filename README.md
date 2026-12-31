@@ -4,7 +4,7 @@ Jogo de oficina para Windows: desmontar, consertar, pintar e dirigir carros dos 
 
 ## Baixar
 
-**[Baixar a versão 14.10 (1,4 GB)](https://github.com/guilhermeabreumh-cloud/garagem86-jogo/releases/download/v14.10/garagem86-14.10.zip)**
+**[Baixar a versão 14.11 (1,5 GB)](https://github.com/guilhermeabreumh-cloud/garagem86-jogo/releases/download/v14.11/garagem86-14.11.zip)**
 
 As outras versões ficam em [Releases](https://github.com/guilhermeabreumh-cloud/garagem86-jogo/releases). Não use o botão "Code": ele baixa só este texto.
 
@@ -20,7 +20,7 @@ Windows 64 bits, placa de vídeo com DirectX 12 e driver atualizado. Não precis
 
 ## Já tem uma versão antiga?
 
-Extraia a 14.10 em outro lugar, sem misturar com a pasta antiga. Antes de abrir, guarde uma cópia da pasta do jogo salvo: `%USERPROFILE%\AppData\LocalLow\Garagem 86\Garagem 86`. Para jogar em dois, os dois precisam trocar para a 14.10.
+Extraia a 14.11 em outro lugar, sem misturar com a pasta antiga. Antes de abrir, guarde uma cópia da pasta do jogo salvo: `%USERPROFILE%\AppData\LocalLow\Garagem 86\Garagem 86`. Para jogar em dois, os dois precisam trocar para a 14.11. Depois de gravado na 14.11, o jogo salvo não volta para a 14.10.
 
 ## Jogar em dois
 
@@ -32,15 +32,17 @@ Extraia a 14.10 em outro lugar, sem misturar com a pasta antiga. Antes de abrir,
 
 ## Defeitos conhecidos
 
-- No hatch, com a porta aberta, o forro desce uns 3 cm além da borda de baixo e fica afastado da chapa.
+- Ao usar a chave no para-lama, no filtro de ar ou no carburador, o antebraço pode atravessar a lataria. O serviço termina normalmente.
+- O capô pode se mexer sem a mão aparecer na tela.
+- No Voyage, há uma mancha preta na caixa de roda, dentro do cofre.
 - No Chevette, um dos quatro parafusos do para-lama para a uns 4 mm da chapa.
 - No Voyage de um jogo salvo, uma emenda de pintura por dentro ou na borda da porta pode aparecer 2 a 4 cm fora do lugar.
 - Carro pintado na 14.3 ou na 14.4 pode abrir com a tinta fora do lugar.
 - Em dois, com conexão ruim na hora da batida, um dos carros pode não amassar.
-- Lataria já batida em garagem da 14.9 pode aparecer com o amassado cerca de 1 cm deslocado.
+- No Opala, um amassado antigo pela metade na porta esquerda ou na tampa pode mudar um pouco de contorno.
 - Se a conexão cair numa corrida apostada, quem caiu perde a aposta.
 - Travadinhas curtas ao abrir a garagem e ao trocar de carro.
-- Entre dois computadores, pela rede, a 14.10 ainda não foi testada.
+- Entre dois computadores, pela rede, a 14.11 ainda não foi testada.
 
 ## Créditos
 
